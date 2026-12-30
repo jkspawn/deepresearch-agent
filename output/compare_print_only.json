@@ -1,0 +1,358 @@
+{
+  "input": "print 함수 사용법",
+  "target_audience": "Python 입문자",
+  "run_id": "print_only",
+  "team": {
+    "metrics": {
+      "plan_duration": 6.11,
+      "total_concepts": 5,
+      "worker_metrics": [
+        {
+          "concept_id": 1,
+          "title": "print 함수 기본 사용법",
+          "is_retry": false,
+          "duration": 9.21,
+          "tool_calls": 1,
+          "messages_count": 5,
+          "start_time": 1798596987.39,
+          "end_time": 1798596996.596
+        },
+        {
+          "concept_id": 2,
+          "title": "여러 인자 출력하기",
+          "is_retry": false,
+          "duration": 9.59,
+          "tool_calls": 2,
+          "messages_count": 6,
+          "start_time": 1798596987.401,
+          "end_time": 1798596996.986
+        },
+        {
+          "concept_id": 3,
+          "title": "문자열 포맷팅",
+          "is_retry": false,
+          "duration": 15.26,
+          "tool_calls": 2,
+          "messages_count": 6,
+          "start_time": 1798596987.412,
+          "end_time": 1798597002.668
+        },
+        {
+          "concept_id": 4,
+          "title": "출력 옵션 조정하기",
+          "is_retry": false,
+          "duration": 12.7,
+          "tool_calls": 3,
+          "messages_count": 8,
+          "start_time": 1798596987.42,
+          "end_time": 1798597000.117
+        },
+        {
+          "concept_id": 5,
+          "title": "파일에 출력하기",
+          "is_retry": false,
+          "duration": 12.9,
+          "tool_calls": 2,
+          "messages_count": 6,
+          "start_time": 1798596987.428,
+          "end_time": 1798597000.325
+        }
+      ],
+      "total_tool_calls": 10,
+      "review_flags": [
+        {
+          "concept_id": 1,
+          "title": "print 함수 기본 사용법",
+          "issues": [],
+          "needs_retry": false,
+          "retry_task": null,
+          "feedback": ""
+        },
+        {
+          "concept_id": 2,
+          "title": "여러 인자 출력하기",
+          "issues": [],
+          "needs_retry": false,
+          "retry_task": null,
+          "feedback": ""
+        },
+        {
+          "concept_id": 3,
+          "title": "문자열 포맷팅",
+          "issues": [],
+          "needs_retry": false,
+          "retry_task": null,
+          "feedback": ""
+        },
+        {
+          "concept_id": 4,
+          "title": "출력 옵션 조정하기",
+          "issues": [],
+          "needs_retry": false,
+          "retry_task": null,
+          "feedback": ""
+        },
+        {
+          "concept_id": 5,
+          "title": "파일에 출력하기",
+          "issues": [],
+          "needs_retry": false,
+          "retry_task": null,
+          "feedback": ""
+        }
+      ],
+      "wall_clock_duration": 21.63
+    },
+    "evaluation": {
+      "total_concepts": 5,
+      "code_success_rate": 1.0,
+      "quiz_format_accuracy": 1.0,
+      "content_completeness": 1.0
+    },
+    "sections": [
+      {
+        "concept_id": 1,
+        "title": "print 함수 기본 사용법",
+        "explanation": "Python에서 `print()` 함수는 화면에 정보를 출력하는 데 사용됩니다. 이 함수는 문자열, 숫자 등 다양한 데이터를 출력할 수 있습니다. 예를 들어, `print('Hello, World!')`를 사용하면 'Hello, World!'라는 문자열이 화면에 출력됩니다.",
+        "example_code": "print('Hello, World!')",
+        "expected_output": "Hello, World!",
+        "quiz": [
+          {
+            "question": "print 함수의 기본적인 용도는 무엇인가요?",
+            "options": [
+              "데이터를 저장하기 위해",
+              "화면에 정보를 출력하기 위해",
+              "파일을 읽기 위해",
+              "네트워크 통신을 위해"
+            ],
+            "answer_index": 1,
+            "explanation": "print 함수는 화면에 정보를 출력하기 위해 사용됩니다."
+          },
+          {
+            "question": "다음 중 print 함수로 출력할 수 없는 것은 무엇인가요?",
+            "options": [
+              "문자열",
+              "숫자",
+              "리스트",
+              "파일"
+            ],
+            "answer_index": 3,
+            "explanation": "print 함수는 문자열, 숫자, 리스트 등을 출력할 수 있지만, 파일 자체를 출력할 수는 없습니다."
+          }
+        ],
+        "tips": "print 함수는 다양한 데이터 타입을 출력할 수 있으니, 여러 가지 데이터를 시도해 보세요."
+      },
+      {
+        "concept_id": 2,
+        "title": "여러 인자 출력하기",
+        "explanation": "Python의 print 함수는 여러 개의 인자를 받아서 한 번에 출력할 수 있습니다. 각 인자는 쉼표로 구분하여 나열하면 됩니다. 이때, 인자들은 자동으로 공백으로 구분되어 출력됩니다. 예를 들어, print('Hello', 'World', 2023)와 같이 사용하면 'Hello', 'World', 2023이 공백으로 구분되어 출력됩니다.",
+        "example_code": "print('Hello', 'World', 2023)\nprint('Python', 'is', 'fun!', 2023)",
+        "expected_output": "Hello World 2023\nPython is fun! 2023",
+        "quiz": [
+          {
+            "question": "print 함수에 여러 개의 인자를 전달할 때, 인자들은 어떻게 구분되나요?",
+            "options": [
+              "세미콜론으로 구분한다",
+              "쉼표로 구분한다",
+              "공백으로 구분한다",
+              "슬래시로 구분한다"
+            ],
+            "answer_index": 1,
+            "explanation": "print 함수에 여러 개의 인자를 전달할 때는 쉼표로 구분해야 합니다."
+          },
+          {
+            "question": "다음 중 print('Hello', 'World', 2023) 의 출력 결과는 무엇인가요?",
+            "options": [
+              "Hello World 2023",
+              "Hello, World, 2023",
+              "HelloWorld2023",
+              "2023 Hello World"
+            ],
+            "answer_index": 0,
+            "explanation": "print 함수는 각 인자를 공백으로 구분하여 출력하므로, 출력 결과는 'Hello World 2023'입니다."
+          }
+        ],
+        "tips": "여러 인자를 출력할 때는 각 인자 사이에 쉼표를 사용하세요. 인자의 데이터 타입은 상관없이 모두 출력할 수 있습니다."
+      },
+      {
+        "concept_id": 3,
+        "title": "문자열 포맷팅",
+        "explanation": "문자열 포맷팅은 문자열 안에 변수의 값을 삽입하는 방법입니다. Python에서는 f-string과 format() 메서드를 사용하여 문자열을 포맷팅할 수 있습니다.\n\n1. **f-string**: 문자열 앞에 'f'를 붙이고 중괄호 `{}` 안에 변수를 넣어 사용합니다.\n   예: `name = 'Alice'; age = 30; print(f'My name is {name} and I am {age} years old.')`\n\n2. **format() 메서드**: 문자열 안에 `{}`를 사용하고, 문자열의 `format()` 메서드를 호출하여 값을 전달합니다.\n   예: `name = 'Bob'; age = 25; formatted_string = 'My name is {} and I am {} years old.'.format(name, age)`",
+        "example_code": "name = 'Alice'\nage = 30\nprint(f'My name is {name} and I am {age} years old.')\n\nname = 'Bob'\nage = 25\nformatted_string = 'My name is {} and I am {} years old.'.format(name, age)\nprint(formatted_string)",
+        "expected_output": "My name is Alice and I am 30 years old.\nMy name is Bob and I am 25 years old.",
+        "quiz": [
+          {
+            "question": "f-string을 사용하여 문자열을 포맷팅할 때, 어떤 문자를 문자열 앞에 붙여야 하나요?",
+            "options": [
+              "f",
+              "g",
+              "s",
+              "p"
+            ],
+            "answer_index": 0,
+            "explanation": "f-string을 사용하기 위해서는 문자열 앞에 'f'를 붙여야 합니다."
+          },
+          {
+            "question": "format() 메서드를 사용하여 문자열을 포맷팅할 때, 어떤 기호를 사용하여 변수를 삽입하나요?",
+            "options": [
+              "[]",
+              "()",
+              "{}",
+              "<>"
+            ],
+            "answer_index": 2,
+            "explanation": "format() 메서드를 사용할 때는 '{}' 기호를 사용하여 변수를 삽입합니다."
+          }
+        ],
+        "tips": "f-string은 Python 3.6 이상에서 사용할 수 있으며, 가독성이 좋고 성능이 뛰어납니다. format() 메서드는 이전 버전에서도 사용 가능합니다."
+      },
+      {
+        "concept_id": 4,
+        "title": "출력 옵션 조정하기",
+        "explanation": "Python의 print 함수는 다양한 매개변수를 사용하여 출력 형식을 조정할 수 있습니다. 그 중 'sep'와 'end' 매개변수를 사용하여 출력의 구분자와 끝나는 문자를 설정할 수 있습니다.\n\n- `sep`: 여러 인자를 출력할 때 각 인자 사이에 들어갈 문자열을 지정합니다. 기본값은 공백입니다.\n- `end`: 출력이 끝난 후에 추가할 문자열을 지정합니다. 기본값은 줄바꿈입니다.\n\n예를 들어, `print('Hello', 'World', sep='-', end='!')`를 실행하면 'Hello'와 'World' 사이에 '-'가 들어가고, 출력이 끝난 후에 '!'가 추가됩니다.",
+        "example_code": "print('Hello', 'World', sep='-', end='!')\nprint('Python', 'is', 'fun', sep='*', end='!!')",
+        "expected_output": "Hello-World!\nPython*is*fun!!",
+        "quiz": [
+          {
+            "question": "다음 중 print 함수의 sep 매개변수의 역할은 무엇인가요?",
+            "options": [
+              "출력의 끝을 정의한다",
+              "여러 인자 사이의 구분자를 정의한다",
+              "출력할 문자열을 정의한다",
+              "출력할 변수의 타입을 정의한다"
+            ],
+            "answer_index": 1,
+            "explanation": "sep 매개변수는 여러 인자 사이에 들어갈 구분자를 정의하는 역할을 합니다."
+          },
+          {
+            "question": "다음 코드의 출력 결과는 무엇인가요? `print('A', 'B', sep='-', end='.')`",
+            "options": [
+              "A B",
+              "A-B.",
+              "A-B",
+              "A.B"
+            ],
+            "answer_index": 1,
+            "explanation": "sep 매개변수로 '-'가 지정되어 A와 B 사이에 '-'가 들어가고, end 매개변수로 '.'가 지정되어 출력의 끝에 '.'가 추가됩니다."
+          }
+        ],
+        "tips": "출력 옵션을 조정하여 원하는 형식으로 데이터를 표시할 수 있습니다. 연습을 통해 다양한 조합을 시도해 보세요."
+      },
+      {
+        "concept_id": 5,
+        "title": "파일에 출력하기",
+        "explanation": "Python에서는 `print()` 함수를 사용하여 파일에 데이터를 출력할 수 있습니다. 이를 위해 `open()` 함수를 사용하여 파일을 열고, `print()`의 `file` 매개변수를 통해 출력할 파일을 지정합니다. 아래 예제에서는 'output.txt'라는 파일에 문자열을 기록하는 방법을 보여줍니다.",
+        "example_code": "# 파일에 출력하기\n\n# 'output.txt'라는 파일을 쓰기 모드로 엽니다.\nwith open('output.txt', 'w') as file:\n    # 파일에 문자열을 출력합니다.\n    print('안녕하세요, 파일에 출력합니다!', file=file)\n    print('이것은 두 번째 줄입니다.', file=file)\n\n# 파일을 닫고 내용 확인을 위해 읽어봅니다.\nwith open('output.txt', 'r') as file:\n    content = file.read()\n\ncontent",
+        "expected_output": "안녕하세요, 파일에 출력합니다!\n이것은 두 번째 줄입니다.",
+        "quiz": [
+          {
+            "question": "파일에 데이터를 출력하기 위해 사용해야 하는 함수는 무엇인가요?",
+            "options": [
+              "write()",
+              "print()",
+              "output()",
+              "save()"
+            ],
+            "answer_index": 1,
+            "explanation": "파일에 데이터를 출력하기 위해서는 `print()` 함수를 사용해야 합니다."
+          },
+          {
+            "question": "파일을 열 때 사용하는 모드는 무엇인가요?",
+            "options": [
+              "읽기 모드",
+              "쓰기 모드",
+              "추가 모드",
+              "모두 해당"
+            ],
+            "answer_index": 1,
+            "explanation": "'w' 모드는 파일을 쓰기 모드로 열어 기존 내용을 지우고 새로운 내용을 작성할 수 있게 합니다."
+          }
+        ],
+        "tips": "파일 작업 후에는 항상 파일을 닫아야 합니다. `with` 문을 사용하면 자동으로 파일이 닫히므로 안전합니다."
+      }
+    ]
+  },
+  "baseline": {
+    "metrics": {
+      "wall_clock_duration": 13.43,
+      "tool_calls": 3,
+      "messages_count": 8
+    },
+    "evaluation": {
+      "total_concepts": 2,
+      "code_success_rate": 1.0,
+      "quiz_format_accuracy": 1.0,
+      "content_completeness": 1.0
+    },
+    "sections": [
+      {
+        "title": "기본 사용법",
+        "explanation": "print 함수는 Python에서 데이터를 출력하는 데 사용됩니다. 기본적으로 문자열, 숫자, 변수 등을 화면에 표시할 수 있습니다.",
+        "example_code": "print('Hello, World!')",
+        "expected_output": "Hello, World!",
+        "quiz": [
+          {
+            "question": "print 함수의 기본적인 용도는 무엇인가요?",
+            "options": [
+              "A. 데이터를 입력받는다",
+              "B. 데이터를 출력한다",
+              "C. 데이터를 저장한다",
+              "D. 데이터를 삭제한다"
+            ],
+            "answer_index": 1,
+            "explanation": "print 함수는 데이터를 화면에 출력하는 데 사용됩니다."
+          },
+          {
+            "question": "다음 중 print 함수로 출력할 수 없는 것은 무엇인가요?",
+            "options": [
+              "A. 문자열",
+              "B. 숫자",
+              "C. 리스트",
+              "D. 파일"
+            ],
+            "answer_index": 3,
+            "explanation": "print 함수는 문자열, 숫자, 리스트 등은 출력할 수 있지만, 파일 자체를 출력할 수는 없습니다."
+          }
+        ],
+        "tips": "print 함수는 여러 개의 인자를 동시에 출력할 수 있습니다. 예를 들어, print('Hello', 'World')는 'Hello World'를 출력합니다."
+      },
+      {
+        "title": "여러 인자 출력하기",
+        "explanation": "print 함수는 여러 개의 인자를 공백으로 구분하여 출력할 수 있습니다. 각 인자는 쉼표로 구분하여 전달합니다.",
+        "example_code": "print('Python', 'is', 'fun!')",
+        "expected_output": "Python is fun!",
+        "quiz": [
+          {
+            "question": "다음 코드의 출력 결과는 무엇인가요? print('A', 'B', 'C')",
+            "options": [
+              "A. ABC",
+              "B. A B C",
+              "C. 'A', 'B', 'C'",
+              "D. A,B,C"
+            ],
+            "answer_index": 1,
+            "explanation": "print 함수는 기본적으로 인자들 사이에 공백을 넣어 출력합니다."
+          },
+          {
+            "question": "print('Hello', 'World', sep='-')의 출력 결과는 무엇인가요?",
+            "options": [
+              "A. HelloWorld",
+              "B. Hello-World",
+              "C. Hello World",
+              "D. Hello, World"
+            ],
+            "answer_index": 1,
+            "explanation": "sep 매개변수를 사용하면 인자들 사이에 원하는 구분자를 넣을 수 있습니다."
+          }
+        ],
+        "tips": "sep 매개변수를 사용하여 출력할 때 인자들 사이의 구분자를 변경할 수 있습니다."
+      }
+    ]
+  },
+  "winner": {
+    "code_success_rate": "tie",
+    "quiz_format_accuracy": "tie",
+    "content_completeness": "tie",
+    "speed": "baseline"
+  }
+}

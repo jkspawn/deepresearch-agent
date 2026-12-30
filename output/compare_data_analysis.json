@@ -1,0 +1,470 @@
+{
+  "input": "Python 데이터 분석 입문: pandas 핵심 기능",
+  "target_audience": "Python 기본 문법을 아는 대학생",
+  "run_id": "data_analysis",
+  "team": {
+    "metrics": {
+      "plan_duration": 6.46,
+      "total_concepts": 6,
+      "worker_metrics": [
+        {
+          "concept_id": 1,
+          "title": "pandas 소개 및 설치",
+          "is_retry": false,
+          "duration": 16.02,
+          "tool_calls": 2,
+          "messages_count": 6,
+          "start_time": 1798596906.866,
+          "end_time": 1798596922.883
+        },
+        {
+          "concept_id": 2,
+          "title": "DataFrame과 Series 이해하기",
+          "is_retry": false,
+          "duration": 16.05,
+          "tool_calls": 2,
+          "messages_count": 6,
+          "start_time": 1798596906.885,
+          "end_time": 1798596922.932
+        },
+        {
+          "concept_id": 3,
+          "title": "데이터 불러오기 및 저장하기",
+          "is_retry": false,
+          "duration": 18.22,
+          "tool_calls": 2,
+          "messages_count": 6,
+          "start_time": 1798596906.895,
+          "end_time": 1798596925.114
+        },
+        {
+          "concept_id": 4,
+          "title": "데이터 탐색 및 요약하기",
+          "is_retry": false,
+          "duration": 22.16,
+          "tool_calls": 2,
+          "messages_count": 6,
+          "start_time": 1798596906.905,
+          "end_time": 1798596929.068
+        },
+        {
+          "concept_id": 5,
+          "title": "데이터 필터링 및 정렬하기",
+          "is_retry": false,
+          "duration": 17.41,
+          "tool_calls": 2,
+          "messages_count": 6,
+          "start_time": 1798596906.913,
+          "end_time": 1798596924.326
+        },
+        {
+          "concept_id": 6,
+          "title": "데이터 전처리 및 결합하기",
+          "is_retry": false,
+          "duration": 23.25,
+          "tool_calls": 2,
+          "messages_count": 6,
+          "start_time": 1798596906.92,
+          "end_time": 1798596930.173
+        }
+      ],
+      "total_tool_calls": 12,
+      "review_flags": [
+        {
+          "concept_id": 1,
+          "title": "pandas 소개 및 설치",
+          "issues": [],
+          "needs_retry": false,
+          "retry_task": null,
+          "feedback": ""
+        },
+        {
+          "concept_id": 2,
+          "title": "DataFrame과 Series 이해하기",
+          "issues": [],
+          "needs_retry": false,
+          "retry_task": null,
+          "feedback": ""
+        },
+        {
+          "concept_id": 3,
+          "title": "데이터 불러오기 및 저장하기",
+          "issues": [],
+          "needs_retry": false,
+          "retry_task": null,
+          "feedback": ""
+        },
+        {
+          "concept_id": 4,
+          "title": "데이터 탐색 및 요약하기",
+          "issues": [],
+          "needs_retry": false,
+          "retry_task": null,
+          "feedback": ""
+        },
+        {
+          "concept_id": 5,
+          "title": "데이터 필터링 및 정렬하기",
+          "issues": [],
+          "needs_retry": false,
+          "retry_task": null,
+          "feedback": ""
+        },
+        {
+          "concept_id": 6,
+          "title": "데이터 전처리 및 결합하기",
+          "issues": [],
+          "needs_retry": false,
+          "retry_task": null,
+          "feedback": ""
+        }
+      ],
+      "wall_clock_duration": 35.8
+    },
+    "evaluation": {
+      "total_concepts": 6,
+      "code_success_rate": 1.0,
+      "quiz_format_accuracy": 1.0,
+      "content_completeness": 1.0
+    },
+    "sections": [
+      {
+        "concept_id": 1,
+        "title": "pandas 소개 및 설치",
+        "explanation": "pandas는 데이터 분석을 위한 강력한 Python 라이브러리입니다. 데이터프레임과 시리즈와 같은 데이터 구조를 제공하여, 대량의 데이터를 쉽게 조작하고 분석할 수 있도록 도와줍니다. pandas를 사용하면 데이터의 정리, 변환, 필터링, 집계 등을 간편하게 수행할 수 있습니다.\n\npandas를 설치하려면, 터미널이나 명령 프롬프트에서 다음 명령어를 입력하세요:\n\n```\npip install pandas\n```\n\n설치가 완료되면, pandas를 import하여 사용할 수 있습니다.",
+        "example_code": "import pandas as pd\n\ndata = {'이름': ['Alice', 'Bob', 'Charlie'], '나이': [25, 30, 35]}\n데이터프레임 = pd.DataFrame(data)\nprint(데이터프레임)",
+        "expected_output": "        이름  나이\n0    Alice  25\n1      Bob  30\n2  Charlie  35",
+        "quiz": [
+          {
+            "question": "pandas는 어떤 용도로 주로 사용되나요?",
+            "options": [
+              "웹 개발",
+              "데이터 분석",
+              "게임 개발",
+              "시스템 프로그래밍"
+            ],
+            "answer_index": 1,
+            "explanation": "pandas는 데이터 분석을 위한 라이브러리로, 데이터 조작과 분석에 특화되어 있습니다."
+          },
+          {
+            "question": "pandas를 설치하기 위해 사용하는 명령어는 무엇인가요?",
+            "options": [
+              "install pandas",
+              "pip install pandas",
+              "pandas install",
+              "pip add pandas"
+            ],
+            "answer_index": 1,
+            "explanation": "pandas를 설치하기 위해서는 'pip install pandas' 명령어를 사용해야 합니다."
+          }
+        ],
+        "tips": "pandas를 설치한 후, Jupyter Notebook이나 Python 스크립트에서 쉽게 사용할 수 있습니다."
+      },
+      {
+        "concept_id": 2,
+        "title": "DataFrame과 Series 이해하기",
+        "explanation": "Pandas는 데이터 분석을 위한 강력한 라이브러리로, 두 가지 주요 데이터 구조인 Series와 DataFrame을 제공합니다. \n\n- **Series**: 1차원 배열로, 인덱스와 값을 가집니다. 각 값은 인덱스를 통해 접근할 수 있습니다. \n- **DataFrame**: 2차원 배열로, 행과 열로 구성되어 있습니다. 각 열은 서로 다른 데이터 타입을 가질 수 있으며, 인덱스를 통해 행에 접근할 수 있습니다.\n\n이 두 구조는 데이터 분석에서 매우 유용하게 사용됩니다.",
+        "example_code": "import pandas as pd\n\n# Series 생성\nseries_data = pd.Series([1, 2, 3, 4, 5])\n\n# DataFrame 생성\ndataframe_data = pd.DataFrame({\n    'A': [1, 2, 3],\n    'B': [4, 5, 6]\n})\n\nseries_data, dataframe_data",
+        "expected_output": "0    1\n1    2\n2    3\n3    4\n4    5\ndtype: int64\n\n   A  B\n0  1  4\n1  2  5\n2  3  6",
+        "quiz": [
+          {
+            "question": "Series는 몇 차원 구조인가요?",
+            "options": [
+              "1차원",
+              "2차원",
+              "3차원",
+              "4차원"
+            ],
+            "answer_index": 0,
+            "explanation": "Series는 1차원 배열로, 인덱스와 값을 가집니다."
+          },
+          {
+            "question": "DataFrame의 각 열은 무엇을 가질 수 있나요?",
+            "options": [
+              "모두 같은 데이터 타입",
+              "서로 다른 데이터 타입",
+              "오직 문자열 데이터",
+              "오직 숫자 데이터"
+            ],
+            "answer_index": 1,
+            "explanation": "DataFrame의 각 열은 서로 다른 데이터 타입을 가질 수 있습니다."
+          }
+        ],
+        "tips": "Series와 DataFrame을 사용할 때, 인덱스를 잘 활용하면 데이터에 더 쉽게 접근할 수 있습니다."
+      },
+      {
+        "concept_id": 3,
+        "title": "데이터 불러오기 및 저장하기",
+        "explanation": "데이터를 불러오고 저장하는 것은 데이터 분석의 중요한 첫 단계입니다. Python에서는 CSV 파일과 Excel 파일에서 데이터를 불러오는 방법이 있으며, DataFrame을 CSV 파일로 저장하는 방법도 있습니다. \n\n### CSV 파일에서 데이터 불러오기\nPython의 내장 `csv` 모듈을 사용하여 CSV 파일에서 데이터를 읽을 수 있습니다. \n\n### Excel 파일에서 데이터 불러오기\n`pandas` 라이브러리를 사용하면 Excel 파일에서 데이터를 쉽게 불러올 수 있습니다. \n\n### DataFrame을 CSV 파일로 저장하기\n`pandas`의 `to_csv` 메서드를 사용하여 DataFrame을 CSV 파일로 저장할 수 있습니다.",
+        "example_code": "import csv\n\n# CSV 파일에서 데이터 불러오기\n# (실제 파일 경로에 맞게 수정해야 합니다)\n# with open('data.csv', mode='r') as file:\n#     csv_reader = csv.reader(file)\n#     for row in csv_reader:\n#         print(row)\n\n# 데이터 저장하기\ndata_to_save = [['Name', 'Age'], ['Alice', 30], ['Bob', 25]]\nwith open('output.csv', mode='w', newline='') as file:\n    csv_writer = csv.writer(file)\n    csv_writer.writerows(data_to_save)\n\nprint('Data saved to output.csv')\n\nimport pandas as pd\n\n# Excel 파일에서 데이터 불러오기\n# (실제 파일 경로에 맞게 수정해야 합니다)\n# excel_data = pd.read_excel('data.xlsx')\n# print(excel_data)\n\n# DataFrame을 CSV 파일로 저장하기\n# excel_data.to_csv('output_from_excel.csv', index=False)\n# print('Data saved to output_from_excel.csv')",
+        "expected_output": "Data saved to output.csv",
+        "quiz": [
+          {
+            "question": "CSV 파일에서 데이터를 불러오기 위해 사용하는 모듈은 무엇인가요?",
+            "options": [
+              "pandas",
+              "csv",
+              "numpy",
+              "json"
+            ],
+            "answer_index": 1,
+            "explanation": "CSV 파일을 다루기 위해서는 Python의 내장 csv 모듈을 사용합니다."
+          },
+          {
+            "question": "DataFrame을 CSV 파일로 저장하기 위해 사용하는 메서드는 무엇인가요?",
+            "options": [
+              "save_csv()",
+              "to_csv()",
+              "write_csv()",
+              "export_csv()"
+            ],
+            "answer_index": 1,
+            "explanation": "DataFrame을 CSV 파일로 저장하기 위해서는 pandas의 to_csv() 메서드를 사용합니다."
+          }
+        ],
+        "tips": "실제 파일을 사용하여 코드를 실행할 때는 파일 경로를 올바르게 지정해야 합니다."
+      },
+      {
+        "concept_id": 4,
+        "title": "데이터 탐색 및 요약하기",
+        "explanation": "데이터 탐색은 데이터의 구조와 내용을 이해하는 데 중요한 과정입니다. Pandas의 DataFrame을 사용하면 데이터를 쉽게 탐색할 수 있습니다. 주요 탐색 메서드로는 `head()`, `tail()`, `describe()`가 있습니다.\n\n- `head(n)`: DataFrame의 처음 n개의 행을 반환합니다. 기본값은 5입니다.\n- `tail(n)`: DataFrame의 마지막 n개의 행을 반환합니다. 기본값은 5입니다.\n- `describe()`: 수치형 데이터의 요약 통계량(평균, 표준편차, 최소값, 25% 분위수, 중앙값, 75% 분위수, 최대값)을 반환합니다.",
+        "example_code": "import pandas as pd\n\n# 샘플 데이터 생성\ndata = {\n    '이름': ['Alice', 'Bob', 'Charlie', 'David', 'Eva'],\n    '나이': [24, 30, 22, 35, 29],\n    '점수': [85, 90, 78, 88, 92]\n}\n\n# DataFrame 생성\nstudents_df = pd.DataFrame(data)\n\n# 데이터 탐색\nhead_data = students_df.head()  # 처음 5개 행\n\n# 마지막 5개 행\ntail_data = students_df.tail()  # 마지막 5개 행\n\n# 요약 통계량\nsummary_stats = students_df.describe()\n\nhead_data, tail_data, summary_stats",
+        "expected_output": "(   이름  나이  점수\n0  Alice  24  85\n1    Bob  30  90\n2 Charlie  22  78\n3  David  35  88\n4    Eva  29  92,   이름  나이  점수\n0  Alice  24  85\n1    Bob  30  90\n2 Charlie  22  78\n3  David  35  88\n4    Eva  29  92,          나이       점수\ncount   5.000000   5.000000\nmean   26.000000  86.600000\nstd     4.242641   5.099020\nmin    22.000000  78.000000\n25%    24.000000  85.000000\n50%    29.000000  88.000000\n75%    30.000000  90.000000\nmax    35.000000  92.000000)",
+        "quiz": [
+          {
+            "question": "DataFrame의 처음 5개 행을 반환하는 메서드는 무엇인가요?",
+            "options": [
+              "head()",
+              "tail()",
+              "describe()",
+              "first()"
+            ],
+            "answer_index": 0,
+            "explanation": "DataFrame의 처음 n개의 행을 반환하는 메서드는 `head()`입니다."
+          },
+          {
+            "question": "다음 중 describe() 메서드의 기능은 무엇인가요?",
+            "options": [
+              "데이터를 정렬한다",
+              "데이터의 요약 통계량을 반환한다",
+              "데이터를 필터링한다",
+              "데이터를 시각화한다"
+            ],
+            "answer_index": 1,
+            "explanation": "`describe()` 메서드는 수치형 데이터의 요약 통계량을 반환하는 기능을 합니다."
+          }
+        ],
+        "tips": "데이터를 탐색할 때는 다양한 메서드를 활용하여 데이터의 구조와 내용을 충분히 이해하는 것이 중요합니다."
+      },
+      {
+        "concept_id": 5,
+        "title": "데이터 필터링 및 정렬하기",
+        "explanation": "데이터 필터링과 정렬은 데이터 분석에서 매우 중요한 작업입니다. 필터링은 특정 조건을 만족하는 데이터만 선택하는 과정이며, 정렬은 데이터를 특정 열의 값을 기준으로 오름차순 또는 내림차순으로 정렬하는 것입니다. 아래는 pandas 라이브러리를 사용하여 DataFrame에서 나이에 따라 데이터를 필터링하고, 점수를 기준으로 정렬하는 예제입니다.",
+        "example_code": "import pandas as pd\n\n# 샘플 데이터 생성\ndata = {\n    '이름': ['철수', '영희', '민수', '지민', '수지'],\n    '나이': [25, 30, 22, 35, 28],\n    '점수': [85, 90, 75, 95, 80]\n}\ndf = pd.DataFrame(data)\n\n# 나이가 30 이상인 데이터 필터링\nfiltered_df = df[df['나이'] >= 30]\n\n# 점수를 기준으로 내림차순 정렬\nsorted_df = filtered_df.sort_values(by='점수', ascending=False)\n\nprint(sorted_df)",
+        "expected_output": "   이름  나이  점수\n3  지민  35  95\n1  영희  30  90\n",
+        "quiz": [
+          {
+            "question": "어떤 조건으로 데이터를 필터링하였나요?",
+            "options": [
+              "나이가 25 이상",
+              "나이가 30 이상",
+              "나이가 35 이상",
+              "나이가 28 이상"
+            ],
+            "answer_index": 1,
+            "explanation": "데이터는 나이가 30 이상인 경우로 필터링하였습니다."
+          },
+          {
+            "question": "정렬 기준은 무엇인가요?",
+            "options": [
+              "이름",
+              "나이",
+              "점수",
+              "성별"
+            ],
+            "answer_index": 2,
+            "explanation": "데이터는 점수를 기준으로 내림차순 정렬하였습니다."
+          }
+        ],
+        "tips": "데이터 필터링과 정렬을 통해 원하는 데이터만 추출하고, 분석하기 쉽게 정리할 수 있습니다. 조건을 잘 설정하는 것이 중요합니다."
+      },
+      {
+        "concept_id": 6,
+        "title": "데이터 전처리 및 결합하기",
+        "explanation": "데이터 전처리는 데이터 분석에서 매우 중요한 단계입니다. 이 과정에서는 결측치를 처리하고, 데이터를 변환하며, 여러 DataFrame을 결합하는 방법을 배웁니다.\n\n1. **결측치 처리**: 데이터셋에 결측치가 있을 경우, 이를 적절히 처리해야 합니다. 예를 들어, 평균값으로 결측치를 대체할 수 있습니다.\n2. **데이터 변환**: 데이터의 형식을 변경하거나 특정 열의 값을 변환할 수 있습니다. 예를 들어, 특정 열의 값을 2배로 늘리는 작업을 할 수 있습니다.\n3. **DataFrame 결합**: 여러 개의 DataFrame을 하나로 결합할 수 있습니다. 수직 결합을 통해 여러 DataFrame을 하나로 합칠 수 있습니다.",
+        "example_code": "import pandas as pd\n\n# 데이터 생성\ndata1 = {'A': [1, 2, None, 4], 'B': [None, 2, 3, 4]}\ndata2 = {'A': [5, 6, 7], 'B': [8, None, 10]}\n\ndf1 = pd.DataFrame(data1)\ndf2 = pd.DataFrame(data2)\n\n# 결측치 처리: 평균으로 대체\ndf1['A'].fillna(df1['A'].mean(), inplace=True)\ndf1['B'].fillna(df1['B'].mean(), inplace=True)\n\ndf2['B'].fillna(df2['B'].mean(), inplace=True)\n\n# 데이터 변환: B열을 2배로 변환\ndf1['B'] = df1['B'] * 2\n\ndf2['B'] = df2['B'] * 2\n\n# 데이터 결합: 수직 결합\ncombined_df = pd.concat([df1, df2], ignore_index=True)\n\nprint(combined_df)",
+        "expected_output": "     A     B\n0  1.0   4.0\n1  2.0   4.0\n2  3.0   6.0\n3  4.0   8.0\n4  5.0  16.0\n5  6.0  10.0\n6  7.0  20.0",
+        "quiz": [
+          {
+            "question": "결측치를 처리하는 방법으로 올바른 것은?",
+            "options": [
+              "평균값으로 대체",
+              "삭제",
+              "0으로 대체",
+              "모두 정답"
+            ],
+            "answer_index": 3,
+            "explanation": "결측치를 처리하는 방법은 여러 가지가 있으며, 평균값으로 대체, 삭제, 0으로 대체 모두 사용될 수 있습니다."
+          },
+          {
+            "question": "여러 DataFrame을 결합할 때 사용하는 함수는?",
+            "options": [
+              "merge()",
+              "concat()",
+              "join()",
+              "combine()"
+            ],
+            "answer_index": 1,
+            "explanation": "여러 DataFrame을 수직으로 결합할 때는 concat() 함수를 사용합니다."
+          }
+        ],
+        "tips": "결측치 처리 방법은 데이터의 특성에 따라 달라질 수 있으므로, 적절한 방법을 선택하는 것이 중요합니다."
+      }
+    ]
+  },
+  "baseline": {
+    "metrics": {
+      "wall_clock_duration": 35.41,
+      "tool_calls": 5,
+      "messages_count": 11
+    },
+    "evaluation": {
+      "total_concepts": 4,
+      "code_success_rate": 1.0,
+      "quiz_format_accuracy": 1.0,
+      "content_completeness": 0.95
+    },
+    "sections": [
+      {
+        "title": "pandas 소개 및 DataFrame 생성",
+        "explanation": "pandas는 데이터 분석을 위한 강력한 라이브러리입니다. DataFrame은 2차원 데이터 구조로, 엑셀의 스프레드시트와 유사합니다. 데이터를 쉽게 조작하고 분석할 수 있습니다.",
+        "example_code": "import pandas as pd\n\ndata = {'Name': ['Alice', 'Bob', 'Charlie'], 'Age': [25, 30, 35]}\n\ndf = pd.DataFrame(data)\nprint(df)",
+        "expected_output": "      Name  Age\n0    Alice   25\n1      Bob   30\n2  Charlie   35",
+        "quiz": [
+          {
+            "question": "DataFrame을 생성하기 위해 어떤 라이브러리를 사용해야 하나요?",
+            "options": [
+              "numpy",
+              "matplotlib",
+              "pandas",
+              "scikit-learn"
+            ],
+            "answer_index": 2,
+            "explanation": "DataFrame은 pandas 라이브러리에서 제공하는 데이터 구조입니다."
+          },
+          {
+            "question": "다음 중 DataFrame의 행을 나타내는 것은 무엇인가요?",
+            "options": [
+              "열",
+              "셀",
+              "인덱스",
+              "데이터"
+            ],
+            "answer_index": 2,
+            "explanation": "DataFrame의 각 행은 인덱스로 구분됩니다."
+          }
+        ],
+        "tips": "pandas를 사용하기 위해서는 먼저 설치해야 합니다. 'pip install pandas' 명령어로 설치하세요."
+      },
+      {
+        "title": "열 선택 및 수정",
+        "explanation": "DataFrame에서 특정 열을 선택하거나 수정할 수 있습니다. 열 선택은 대괄호([])를 사용하여 수행합니다.",
+        "example_code": "import pandas as pd\n\ndata = {'Name': ['Alice', 'Bob', 'Charlie'], 'Age': [25, 30, 35]}\n\ndf = pd.DataFrame(data)\nprint(df['Name'])",
+        "expected_output": "0      Alice\n1        Bob\n2    Charlie\nName: Name, dtype: str",
+        "quiz": [
+          {
+            "question": "DataFrame에서 'Age' 열을 1 증가시키려면 어떤 코드를 사용해야 하나요?",
+            "options": [
+              "df['Age'] + 1",
+              "df['Age'] += 1",
+              "df['Age'] = df['Age'] + 1",
+              "df['Age'] = df['Age']++"
+            ],
+            "answer_index": 2,
+            "explanation": "df['Age'] = df['Age'] + 1 코드를 사용하여 'Age' 열의 값을 수정할 수 있습니다."
+          },
+          {
+            "question": "다음 중 DataFrame에서 특정 열을 선택하는 방법은?",
+            "options": [
+              "df.select('Name')",
+              "df['Name']",
+              "df.get('Name')",
+              "df.Name"
+            ],
+            "answer_index": 1,
+            "explanation": "df['Name']을 사용하여 'Name' 열을 선택할 수 있습니다."
+          }
+        ],
+        "tips": "열을 선택할 때는 대괄호를 사용하고, 열 이름은 문자열로 입력해야 합니다."
+      },
+      {
+        "title": "조건 필터링",
+        "explanation": "DataFrame에서 조건을 사용하여 특정 행을 필터링할 수 있습니다. 예를 들어, 나이가 28세 이상인 사람만 선택할 수 있습니다.",
+        "example_code": "import pandas as pd\n\ndata = {'Name': ['Alice', 'Bob', 'Charlie'], 'Age': [25, 30, 35]}\n\ndf = pd.DataFrame(data)\ndf = df[df['Age'] > 28]\nprint(df)",
+        "expected_output": "      Name  Age\n1      Bob   30\n2  Charlie   35",
+        "quiz": [
+          {
+            "question": "다음 중 나이가 30세 이상인 사람만 선택하는 조건은?",
+            "options": [
+              "df['Age'] < 30",
+              "df['Age'] >= 30",
+              "df['Age'] == 30",
+              "df['Age'] > 30"
+            ],
+            "answer_index": 1,
+            "explanation": "df['Age'] >= 30을 사용하여 30세 이상인 사람을 선택할 수 있습니다."
+          },
+          {
+            "question": "조건 필터링을 통해 DataFrame에서 행을 선택할 때 사용하는 기호는?",
+            "options": [
+              "==",
+              ">",
+              "<",
+              "[]"
+            ],
+            "answer_index": 3,
+            "explanation": "조건 필터링은 df[조건] 형태로 사용합니다."
+          }
+        ],
+        "tips": "조건 필터링을 사용할 때는 조건을 괄호로 감싸야 합니다."
+      },
+      {
+        "title": "CSV 파일로 저장",
+        "explanation": "DataFrame을 CSV 파일로 저장할 수 있습니다. 이는 데이터를 쉽게 공유하고 저장하는 방법입니다.",
+        "example_code": "import pandas as pd\n\ndata = {'Name': ['Alice', 'Bob', 'Charlie'], 'Age': [25, 30, 35]}\n\ndf = pd.DataFrame(data)\ndf.to_csv('output.csv', index=False)",
+        "expected_output": "",
+        "quiz": [
+          {
+            "question": "DataFrame을 CSV 파일로 저장하기 위해 사용하는 메서드는?",
+            "options": [
+              "save_csv()",
+              "to_csv()",
+              "write_csv()",
+              "export_csv()"
+            ],
+            "answer_index": 1,
+            "explanation": "DataFrame.to_csv() 메서드를 사용하여 CSV 파일로 저장할 수 있습니다."
+          },
+          {
+            "question": "CSV 파일 저장 시 인덱스를 저장하지 않으려면 어떤 인자를 사용해야 하나요?",
+            "options": [
+              "index=True",
+              "index=False",
+              "header=False",
+              "columns=False"
+            ],
+            "answer_index": 1,
+            "explanation": "index=False를 사용하면 인덱스를 저장하지 않습니다."
+          }
+        ],
+        "tips": "CSV 파일은 데이터 분석 결과를 다른 사람과 공유할 때 유용합니다."
+      }
+    ]
+  },
+  "winner": {
+    "code_success_rate": "tie",
+    "quiz_format_accuracy": "tie",
+    "content_completeness": "team",
+    "speed": "baseline"
+  }
+}

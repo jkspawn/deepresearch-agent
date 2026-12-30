@@ -1,0 +1,797 @@
+{
+  "input": "Python 리스트 기초",
+  "target_audience": "Python 입문자",
+  "plan": [
+    {
+      "concept_id": 1,
+      "title": "리스트란 무엇인가?",
+      "instructions": "리스트의 정의와 특징을 설명하고, 리스트가 어떻게 데이터를 저장하는지에 대한 예시를 들어보세요.",
+      "difficulty": 1,
+      "prerequisites": []
+    },
+    {
+      "concept_id": 2,
+      "title": "리스트 생성하기",
+      "instructions": "리스트를 생성하는 다양한 방법(빈 리스트, 초기값을 가진 리스트 등)을 설명하고, 각 방법에 대한 코드 예제를 작성하세요.",
+      "difficulty": 2,
+      "prerequisites": [
+        "리스트란 무엇인가?"
+      ]
+    },
+    {
+      "concept_id": 3,
+      "title": "리스트에 요소 추가하기",
+      "instructions": "리스트에 요소를 추가하는 방법(append, extend, insert 등)을 설명하고, 각 방법에 대한 코드 예제를 작성하세요.",
+      "difficulty": 3,
+      "prerequisites": [
+        "리스트 생성하기"
+      ]
+    },
+    {
+      "concept_id": 4,
+      "title": "리스트에서 요소 삭제하기",
+      "instructions": "리스트에서 요소를 삭제하는 방법(remove, pop, del 등)을 설명하고, 각 방법에 대한 코드 예제를 작성하세요.",
+      "difficulty": 3,
+      "prerequisites": [
+        "리스트 생성하기"
+      ]
+    },
+    {
+      "concept_id": 5,
+      "title": "리스트 인덱싱과 슬라이싱",
+      "instructions": "리스트의 인덱싱과 슬라이싱 개념을 설명하고, 이를 활용한 예제 코드를 작성하세요.",
+      "difficulty": 4,
+      "prerequisites": [
+        "리스트 생성하기"
+      ]
+    },
+    {
+      "concept_id": 6,
+      "title": "리스트 정렬과 역순",
+      "instructions": "리스트를 정렬하는 방법(sort)과 역순으로 만드는 방법(reverse)을 설명하고, 각 방법에 대한 코드 예제를 작성하세요.",
+      "difficulty": 4,
+      "prerequisites": [
+        "리스트 생성하기"
+      ]
+    },
+    {
+      "concept_id": 7,
+      "title": "리스트 내포(리스트 컴프리헨션)",
+      "instructions": "리스트 내포의 개념을 설명하고, 이를 활용한 예제 코드를 작성하세요.",
+      "difficulty": 5,
+      "prerequisites": [
+        "리스트 생성하기",
+        "리스트 인덱싱과 슬라이싱"
+      ]
+    }
+  ],
+  "worker_results": [
+    {
+      "concept_id": 1,
+      "title": "리스트란 무엇인가?",
+      "material": {
+        "title": "리스트란 무엇인가?",
+        "explanation": "리스트는 여러 개의 값을 하나의 변수에 저장할 수 있는 자료형입니다. 리스트는 순서가 있는 데이터의 집합으로, 각 요소는 인덱스를 통해 접근할 수 있습니다. 리스트는 다양한 데이터 타입을 포함할 수 있으며, 동적으로 크기를 조절할 수 있는 특징이 있습니다.",
+        "example_code": "# 리스트란 여러 개의 값을 하나의 변수에 저장할 수 있는 자료형입니다.\n\n# 예시로, 학생들의 이름을 저장하는 리스트를 만들어 보겠습니다.\nstudents = ['Alice', 'Bob', 'Charlie', 'David']\n\n# 리스트의 내용을 출력해 봅시다.\nprint('학생 목록:', students)\n\n# 리스트의 길이(요소의 개수)를 출력해 봅시다.\nprint('학생 수:', len(students))\n\n# 특정 학생의 이름을 출력해 봅시다.\nprint('첫 번째 학생:', students[0])\nprint('두 번째 학생:', students[1])",
+        "expected_output": "학생 목록: ['Alice', 'Bob', 'Charlie', 'David']\n학생 수: 4\n첫 번째 학생: Alice\n두 번째 학생: Bob",
+        "quiz": [
+          {
+            "question": "리스트의 특징이 아닌 것은?",
+            "options": [
+              "여러 개의 값을 저장할 수 있다.",
+              "순서가 있는 데이터의 집합이다.",
+              "고정된 크기를 가진다.",
+              "다양한 데이터 타입을 포함할 수 있다."
+            ],
+            "answer_index": 2,
+            "explanation": "리스트는 동적으로 크기를 조절할 수 있기 때문에 고정된 크기를 가지지 않습니다."
+          },
+          {
+            "question": "리스트에서 첫 번째 요소에 접근하기 위한 인덱스는?",
+            "options": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "answer_index": 0,
+            "explanation": "리스트의 인덱스는 0부터 시작하므로 첫 번째 요소에 접근하기 위해서는 인덱스 0을 사용해야 합니다."
+          }
+        ],
+        "tips": "리스트는 다양한 데이터 타입을 저장할 수 있으므로, 숫자, 문자열, 불리언 등 여러 형태의 데이터를 함께 사용할 수 있습니다."
+      },
+      "is_retry": false,
+      "metrics": {
+        "duration": 16.1,
+        "tool_calls": 2,
+        "messages_count": 6,
+        "start_time": 1798597636.934,
+        "end_time": 1798597653.036
+      }
+    },
+    {
+      "concept_id": 2,
+      "title": "리스트 생성하기",
+      "material": {
+        "title": "리스트 생성하기",
+        "explanation": "리스트는 Python에서 여러 값을 저장할 수 있는 자료형입니다. 리스트를 생성하는 방법에는 여러 가지가 있습니다. 여기서는 빈 리스트, 초기값을 가진 리스트, 문자열을 가진 리스트, 그리고 리스트 컴프리헨션을 사용한 리스트 생성 방법을 소개합니다.\n\n1. **빈 리스트**: 아무 요소도 없는 리스트를 생성합니다.\n   ```python\n   empty_list = []\n   ```\n\n2. **초기값을 가진 리스트**: 특정 값으로 초기화된 리스트를 생성합니다.\n   ```python\n   initial_list = [1, 2, 3, 4, 5]\n   ```\n\n3. **문자열을 가진 리스트**: 문자열 요소로 구성된 리스트를 생성합니다.\n   ```python\n   string_list = ['apple', 'banana', 'cherry']\n   ```\n\n4. **리스트 컴프리헨션**: 짧고 간결한 방법으로 리스트를 생성할 수 있습니다. 예를 들어, 0부터 4까지의 숫자의 제곱을 가진 리스트를 생성할 수 있습니다.\n   ```python\n   squared_list = [x**2 for x in range(5)]\n   ```",
+        "example_code": "# 빈 리스트 생성\nempty_list = []\n\n# 초기값을 가진 리스트 생성\ninitial_list = [1, 2, 3, 4, 5]\n\n# 문자열을 가진 리스트 생성\nstring_list = ['apple', 'banana', 'cherry']\n\n# 리스트 컴프리헨션을 사용한 리스트 생성\nsquared_list = [x**2 for x in range(5)]\n\n# 결과 출력\nprint('빈 리스트:', empty_list)\nprint('초기값을 가진 리스트:', initial_list)\nprint('문자열을 가진 리스트:', string_list)\nprint('제곱 리스트:', squared_list)",
+        "expected_output": "빈 리스트: []\n초기값을 가진 리스트: [1, 2, 3, 4, 5]\n문자열을 가진 리스트: ['apple', 'banana', 'cherry']\n제곱 리스트: [0, 1, 4, 9, 16]",
+        "quiz": [
+          {
+            "question": "빈 리스트를 생성하는 방법은 무엇인가요?",
+            "options": [
+              "[]",
+              "{}",
+              "()",
+              "''"
+            ],
+            "answer_index": 0,
+            "explanation": "빈 리스트는 대괄호 '[]'로 생성합니다."
+          },
+          {
+            "question": "리스트 컴프리헨션을 사용하여 0부터 4까지의 제곱을 가진 리스트를 생성하는 코드는 무엇인가요?",
+            "options": [
+              "[x^2 for x in range(5)]",
+              "[x**2 for x in range(5)]",
+              "[x**2 in range(5)]",
+              "[square(x) for x in range(5)]"
+            ],
+            "answer_index": 1,
+            "explanation": "리스트 컴프리헨션에서 제곱을 나타내기 위해 '**' 연산자를 사용합니다."
+          }
+        ],
+        "tips": "리스트를 생성할 때, 요소의 타입이나 개수를 고려하여 적절한 방법을 선택하세요."
+      },
+      "is_retry": false,
+      "metrics": {
+        "duration": 16.57,
+        "tool_calls": 1,
+        "messages_count": 5,
+        "start_time": 1798597636.947,
+        "end_time": 1798597653.515
+      }
+    },
+    {
+      "concept_id": 3,
+      "title": "리스트에 요소 추가하기",
+      "material": {
+        "title": "리스트에 요소 추가하기",
+        "explanation": "리스트에 요소를 추가하는 방법에는 여러 가지가 있습니다. 가장 일반적인 방법은 `append()`, `extend()`, `insert()` 메서드를 사용하는 것입니다.\n\n1. **append()**: 리스트의 끝에 요소를 추가합니다.\n   ```python\n   my_list = [1, 2, 3]\n   my_list.append(4)  # 리스트의 끝에 4 추가\n   ```\n\n2. **extend()**: 리스트에 여러 개의 요소를 추가할 때 사용합니다. 다른 리스트를 인자로 받아서 그 요소들을 추가합니다.\n   ```python\n   my_list.extend([5, 6])  # 리스트에 여러 요소 추가\n   ```\n\n3. **insert()**: 특정 인덱스에 요소를 추가할 때 사용합니다. 첫 번째 인자는 인덱스, 두 번째 인자는 추가할 요소입니다.\n   ```python\n   my_list.insert(0, 0)  # 인덱스 0에 0 추가\n   ```\n\n이 세 가지 방법을 사용하여 리스트에 요소를 추가할 수 있습니다.",
+        "example_code": "# 리스트에 요소 추가하기\n\n# 1. append() 메서드 사용\nmy_list = [1, 2, 3]\nmy_list.append(4)  # 리스트의 끝에 4 추가\n\n# 2. extend() 메서드 사용\nmy_list.extend([5, 6])  # 리스트에 여러 요소 추가\n\n# 3. insert() 메서드 사용\nmy_list.insert(0, 0)  # 인덱스 0에 0 추가\n\n# 최종 리스트 출력\nprint(my_list)",
+        "expected_output": "[0, 1, 2, 3, 4, 5, 6]",
+        "quiz": [
+          {
+            "question": "append() 메서드는 무엇을 하는가?",
+            "options": [
+              "리스트의 시작에 요소 추가",
+              "리스트의 끝에 요소 추가",
+              "리스트의 중간에 요소 추가",
+              "리스트를 비우기"
+            ],
+            "answer_index": 1,
+            "explanation": "append() 메서드는 리스트의 끝에 요소를 추가하는 기능을 합니다."
+          },
+          {
+            "question": "extend() 메서드는 무엇을 하는가?",
+            "options": [
+              "리스트에 하나의 요소 추가",
+              "리스트에 여러 요소 추가",
+              "리스트의 특정 위치에 요소 추가",
+              "리스트의 요소 삭제"
+            ],
+            "answer_index": 1,
+            "explanation": "extend() 메서드는 다른 리스트의 요소들을 현재 리스트에 추가하는 기능을 합니다."
+          }
+        ],
+        "tips": "리스트에 요소를 추가할 때, append()는 하나의 요소, extend()는 여러 요소를 추가할 때 사용하세요. insert()는 특정 위치에 요소를 추가할 수 있습니다."
+      },
+      "is_retry": false,
+      "metrics": {
+        "duration": 17.43,
+        "tool_calls": 2,
+        "messages_count": 6,
+        "start_time": 1798597636.956,
+        "end_time": 1798597654.383
+      }
+    },
+    {
+      "concept_id": 4,
+      "title": "리스트에서 요소 삭제하기",
+      "material": {
+        "title": "리스트에서 요소 삭제하기",
+        "explanation": "리스트에서 요소를 삭제하는 방법에는 여러 가지가 있습니다. 주로 사용되는 방법은 `remove()`, `pop()`, 그리고 `del` 키워드입니다.\n\n1. **remove()**: 특정 값을 가진 첫 번째 요소를 삭제합니다. 만약 해당 값이 리스트에 없다면 오류가 발생합니다.\n2. **pop()**: 리스트의 마지막 요소를 삭제하고 그 값을 반환합니다. 인덱스를 지정하면 해당 인덱스의 요소를 삭제할 수도 있습니다.\n3. **del**: 특정 인덱스의 요소를 삭제합니다. 인덱스를 지정하지 않으면 리스트 전체를 삭제할 수 있습니다.",
+        "example_code": "# 리스트 생성\nfruits = ['사과', '바나나', '체리', '오렌지']\n\n# remove() 메서드 사용\nfruits.remove('바나나')  # '바나나' 삭제\nprint('remove() 후:', fruits)\n\n# pop() 메서드 사용\npopped_fruit = fruits.pop()  # 마지막 요소 삭제\nprint('pop() 후:', fruits)\nprint('pop()으로 삭제된 과일:', popped_fruit)\n\n# del 키워드 사용\ndel fruits[0]  # 첫 번째 요소 삭제\nprint('del 후:', fruits)",
+        "expected_output": "remove() 후: ['사과', '체리', '오렌지']\npop() 후: ['사과', '체리']\npop()으로 삭제된 과일: 오렌지\ndel 후: ['체리']",
+        "quiz": [
+          {
+            "question": "remove() 메서드는 무엇을 삭제하나요?",
+            "options": [
+              "리스트의 마지막 요소",
+              "리스트의 첫 번째 요소",
+              "특정 값을 가진 첫 번째 요소",
+              "리스트 전체"
+            ],
+            "answer_index": 2,
+            "explanation": "remove() 메서드는 리스트에서 특정 값을 가진 첫 번째 요소를 삭제합니다."
+          },
+          {
+            "question": "pop() 메서드를 사용하면 어떤 결과를 얻을 수 있나요?",
+            "options": [
+              "리스트의 모든 요소",
+              "리스트의 마지막 요소",
+              "리스트의 첫 번째 요소",
+              "리스트의 길이"
+            ],
+            "answer_index": 1,
+            "explanation": "pop() 메서드는 리스트의 마지막 요소를 삭제하고 그 값을 반환합니다."
+          }
+        ],
+        "tips": "리스트에서 요소를 삭제할 때는 삭제하려는 요소가 리스트에 존재하는지 확인하는 것이 좋습니다. 그렇지 않으면 오류가 발생할 수 있습니다."
+      },
+      "is_retry": false,
+      "metrics": {
+        "duration": 15.27,
+        "tool_calls": 2,
+        "messages_count": 6,
+        "start_time": 1798597636.966,
+        "end_time": 1798597652.233
+      }
+    },
+    {
+      "concept_id": 5,
+      "title": "리스트 인덱싱과 슬라이싱",
+      "material": {
+        "title": "리스트 인덱싱과 슬라이싱",
+        "explanation": "리스트 인덱싱은 리스트의 특정 요소에 접근하는 방법입니다. 인덱스는 0부터 시작하며, 음수 인덱스를 사용하면 리스트의 끝에서부터 요소에 접근할 수 있습니다. 예를 들어, my_list[0]은 첫 번째 요소를, my_list[-1]은 마지막 요소를 의미합니다.\n\n슬라이싱은 리스트의 일부를 잘라내는 방법으로, my_list[start:end] 형식으로 사용합니다. 여기서 start는 포함되고, end는 포함되지 않습니다. 예를 들어, my_list[1:4]는 1번 인덱스부터 3번 인덱스까지의 요소를 포함하는 새로운 리스트를 생성합니다.",
+        "example_code": "my_list = [10, 20, 30, 40, 50]\n\n# 인덱싱\nfirst_element = my_list[0]  # 첫 번째 요소\nlast_element = my_list[-1]  # 마지막 요소\n\n# 슬라이싱\nsub_list = my_list[1:4]  # 1번 인덱스부터 3번 인덱스까지\n\nprint('첫 번째 요소:', first_element)\nprint('마지막 요소:', last_element)\nprint('슬라이스한 리스트:', sub_list)",
+        "expected_output": "첫 번째 요소: 10\n마지막 요소: 50\n슬라이스한 리스트: [20, 30, 40]",
+        "quiz": [
+          {
+            "question": "my_list = [10, 20, 30, 40, 50]에서 my_list[2]의 값은?",
+            "options": [
+              "10",
+              "20",
+              "30",
+              "40"
+            ],
+            "answer_index": 2,
+            "explanation": "my_list[2]는 0부터 시작하므로, 2번 인덱스의 값은 30입니다."
+          },
+          {
+            "question": "my_list = [10, 20, 30, 40, 50]에서 my_list[1:3]의 결과는?",
+            "options": [
+              "[20, 30]",
+              "[30, 40]",
+              "[20, 30, 40]",
+              "[10, 20]"
+            ],
+            "answer_index": 0,
+            "explanation": "my_list[1:3]는 1번 인덱스부터 2번 인덱스까지의 요소를 포함하므로, 결과는 [20, 30]입니다."
+          }
+        ],
+        "tips": "인덱스는 0부터 시작한다는 점을 항상 기억하세요. 슬라이싱을 할 때는 시작 인덱스는 포함되고, 끝 인덱스는 포함되지 않는다는 점도 주의해야 합니다."
+      },
+      "is_retry": false,
+      "metrics": {
+        "duration": 16.57,
+        "tool_calls": 2,
+        "messages_count": 6,
+        "start_time": 1798597636.977,
+        "end_time": 1798597653.549
+      }
+    },
+    {
+      "concept_id": 6,
+      "title": "리스트 정렬과 역순",
+      "material": {
+        "title": "리스트 정렬과 역순",
+        "explanation": "리스트를 정렬하는 방법과 역순으로 만드는 방법에 대해 알아보겠습니다. \n\n1. **정렬하기**: 리스트의 요소를 오름차순으로 정렬할 수 있습니다. `sort()` 메서드를 사용하면 리스트가 직접 정렬됩니다.\n2. **역순 만들기**: 리스트의 요소를 역순으로 배치할 수 있습니다. `reverse()` 메서드를 사용하면 리스트의 순서가 반대로 바뀝니다.",
+        "example_code": "# 리스트 정렬과 역순 예제\nmy_list = [5, 2, 9, 1, 5, 6]\n\n# 리스트 정렬\nmy_list.sort()\nprint('정렬된 리스트:', my_list)\n\n# 리스트를 역순으로 만들기\nmy_list.reverse()\nprint('역순 리스트:', my_list)",
+        "expected_output": "정렬된 리스트: [1, 2, 5, 5, 6, 9]\n역순 리스트: [9, 6, 5, 5, 2, 1]",
+        "quiz": [
+          {
+            "question": "리스트를 오름차순으로 정렬하기 위해 사용하는 메서드는 무엇인가요?",
+            "options": [
+              "sort()",
+              "reverse()",
+              "append()",
+              "remove()"
+            ],
+            "answer_index": 0,
+            "explanation": "리스트를 오름차순으로 정렬하기 위해서는 `sort()` 메서드를 사용합니다."
+          },
+          {
+            "question": "리스트의 순서를 반대로 바꾸기 위해 사용하는 메서드는 무엇인가요?",
+            "options": [
+              "sort()",
+              "reverse()",
+              "insert()",
+              "extend()"
+            ],
+            "answer_index": 1,
+            "explanation": "`reverse()` 메서드는 리스트의 순서를 반대로 바꾸는 데 사용됩니다."
+          }
+        ],
+        "tips": "리스트를 정렬할 때는 원본 리스트가 변경되므로 주의하세요. 원본 리스트를 유지하고 싶다면 `sorted()` 함수를 사용할 수 있습니다."
+      },
+      "is_retry": false,
+      "metrics": {
+        "duration": 12.51,
+        "tool_calls": 2,
+        "messages_count": 6,
+        "start_time": 1798597636.987,
+        "end_time": 1798597649.501
+      }
+    },
+    {
+      "concept_id": 7,
+      "title": "리스트 내포(리스트 컴프리헨션)",
+      "material": {
+        "title": "리스트 내포(리스트 컴프리헨션)",
+        "explanation": "리스트 내포는 기존 리스트를 기반으로 새로운 리스트를 생성하는 간결한 방법입니다. 일반적으로 반복문과 조건문을 사용하여 리스트를 만들 때보다 코드가 더 짧고 읽기 쉬워집니다. 예를 들어, 0부터 9까지의 제곱수를 생성하거나 특정 조건을 만족하는 요소만 필터링할 때 유용합니다.",
+        "example_code": "# 리스트 내포를 사용하여 0부터 9까지의 제곱수를 생성합니다.\nsquares = [x**2 for x in range(10)]\n\n# 결과 출력\nprint(squares)\n\n# 리스트 내포를 사용하여 짝수만 필터링합니다.\neven_numbers = [x for x in range(20) if x % 2 == 0]\n\n# 결과 출력\nprint(even_numbers)",
+        "expected_output": "[0, 1, 4, 9, 16, 25, 36, 49, 64, 81]\n[0, 2, 4, 6, 8, 10, 12, 14, 16, 18]",
+        "quiz": [
+          {
+            "question": "리스트 내포를 사용하여 0부터 9까지의 제곱수를 생성하는 코드에서 사용된 구문은 무엇인가요?",
+            "options": [
+              "for x in range(10)",
+              "if x % 2 == 0",
+              "x**2",
+              "range(10)"
+            ],
+            "answer_index": 0,
+            "explanation": "리스트 내포에서 'for x in range(10)' 구문은 0부터 9까지의 숫자를 반복하기 위해 사용됩니다."
+          },
+          {
+            "question": "다음 중 리스트 내포를 사용하여 짝수를 필터링하는 코드에서 올바른 조건문은 무엇인가요?",
+            "options": [
+              "if x % 2 == 1",
+              "if x % 2 == 0",
+              "if x > 10",
+              "if x < 5"
+            ],
+            "answer_index": 1,
+            "explanation": "짝수를 필터링하기 위해서는 'if x % 2 == 0' 조건문이 필요합니다."
+          }
+        ],
+        "tips": "리스트 내포는 코드의 가독성을 높여주지만, 복잡한 로직을 포함할 경우 오히려 가독성을 떨어뜨릴 수 있으니 적절히 사용하세요."
+      },
+      "is_retry": false,
+      "metrics": {
+        "duration": 14.54,
+        "tool_calls": 2,
+        "messages_count": 6,
+        "start_time": 1798597636.995,
+        "end_time": 1798597651.534
+      }
+    }
+  ],
+  "review_flags": [
+    {
+      "concept_id": 1,
+      "title": "리스트란 무엇인가?",
+      "issues": [],
+      "needs_retry": false,
+      "retry_task": null,
+      "feedback": ""
+    },
+    {
+      "concept_id": 2,
+      "title": "리스트 생성하기",
+      "issues": [],
+      "needs_retry": false,
+      "retry_task": null,
+      "feedback": ""
+    },
+    {
+      "concept_id": 3,
+      "title": "리스트에 요소 추가하기",
+      "issues": [],
+      "needs_retry": false,
+      "retry_task": null,
+      "feedback": ""
+    },
+    {
+      "concept_id": 4,
+      "title": "리스트에서 요소 삭제하기",
+      "issues": [],
+      "needs_retry": false,
+      "retry_task": null,
+      "feedback": ""
+    },
+    {
+      "concept_id": 5,
+      "title": "리스트 인덱싱과 슬라이싱",
+      "issues": [],
+      "needs_retry": false,
+      "retry_task": null,
+      "feedback": ""
+    },
+    {
+      "concept_id": 6,
+      "title": "리스트 정렬과 역순",
+      "issues": [],
+      "needs_retry": false,
+      "retry_task": null,
+      "feedback": ""
+    },
+    {
+      "concept_id": 7,
+      "title": "리스트 내포(리스트 컴프리헨션)",
+      "issues": [],
+      "needs_retry": false,
+      "retry_task": null,
+      "feedback": ""
+    }
+  ],
+  "retry_count": 1,
+  "final_output": {
+    "title": "Python 리스트 기초",
+    "target_audience": "Python 입문자",
+    "sections": [
+      {
+        "concept_id": 1,
+        "title": "리스트란 무엇인가?",
+        "explanation": "리스트는 여러 개의 값을 하나의 변수에 저장할 수 있는 자료형입니다. 리스트는 순서가 있는 데이터의 집합으로, 각 요소는 인덱스를 통해 접근할 수 있습니다. 리스트는 다양한 데이터 타입을 포함할 수 있으며, 동적으로 크기를 조절할 수 있는 특징이 있습니다.",
+        "example_code": "# 리스트란 여러 개의 값을 하나의 변수에 저장할 수 있는 자료형입니다.\n\n# 예시로, 학생들의 이름을 저장하는 리스트를 만들어 보겠습니다.\nstudents = ['Alice', 'Bob', 'Charlie', 'David']\n\n# 리스트의 내용을 출력해 봅시다.\nprint('학생 목록:', students)\n\n# 리스트의 길이(요소의 개수)를 출력해 봅시다.\nprint('학생 수:', len(students))\n\n# 특정 학생의 이름을 출력해 봅시다.\nprint('첫 번째 학생:', students[0])\nprint('두 번째 학생:', students[1])",
+        "expected_output": "학생 목록: ['Alice', 'Bob', 'Charlie', 'David']\n학생 수: 4\n첫 번째 학생: Alice\n두 번째 학생: Bob",
+        "quiz": [
+          {
+            "question": "리스트의 특징이 아닌 것은?",
+            "options": [
+              "여러 개의 값을 저장할 수 있다.",
+              "순서가 있는 데이터의 집합이다.",
+              "고정된 크기를 가진다.",
+              "다양한 데이터 타입을 포함할 수 있다."
+            ],
+            "answer_index": 2,
+            "explanation": "리스트는 동적으로 크기를 조절할 수 있기 때문에 고정된 크기를 가지지 않습니다."
+          },
+          {
+            "question": "리스트에서 첫 번째 요소에 접근하기 위한 인덱스는?",
+            "options": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "answer_index": 0,
+            "explanation": "리스트의 인덱스는 0부터 시작하므로 첫 번째 요소에 접근하기 위해서는 인덱스 0을 사용해야 합니다."
+          }
+        ],
+        "tips": "리스트는 다양한 데이터 타입을 저장할 수 있으므로, 숫자, 문자열, 불리언 등 여러 형태의 데이터를 함께 사용할 수 있습니다."
+      },
+      {
+        "concept_id": 2,
+        "title": "리스트 생성하기",
+        "explanation": "리스트는 Python에서 여러 값을 저장할 수 있는 자료형입니다. 리스트를 생성하는 방법에는 여러 가지가 있습니다. 여기서는 빈 리스트, 초기값을 가진 리스트, 문자열을 가진 리스트, 그리고 리스트 컴프리헨션을 사용한 리스트 생성 방법을 소개합니다.\n\n1. **빈 리스트**: 아무 요소도 없는 리스트를 생성합니다.\n   ```python\n   empty_list = []\n   ```\n\n2. **초기값을 가진 리스트**: 특정 값으로 초기화된 리스트를 생성합니다.\n   ```python\n   initial_list = [1, 2, 3, 4, 5]\n   ```\n\n3. **문자열을 가진 리스트**: 문자열 요소로 구성된 리스트를 생성합니다.\n   ```python\n   string_list = ['apple', 'banana', 'cherry']\n   ```\n\n4. **리스트 컴프리헨션**: 짧고 간결한 방법으로 리스트를 생성할 수 있습니다. 예를 들어, 0부터 4까지의 숫자의 제곱을 가진 리스트를 생성할 수 있습니다.\n   ```python\n   squared_list = [x**2 for x in range(5)]\n   ```",
+        "example_code": "# 빈 리스트 생성\nempty_list = []\n\n# 초기값을 가진 리스트 생성\ninitial_list = [1, 2, 3, 4, 5]\n\n# 문자열을 가진 리스트 생성\nstring_list = ['apple', 'banana', 'cherry']\n\n# 리스트 컴프리헨션을 사용한 리스트 생성\nsquared_list = [x**2 for x in range(5)]\n\n# 결과 출력\nprint('빈 리스트:', empty_list)\nprint('초기값을 가진 리스트:', initial_list)\nprint('문자열을 가진 리스트:', string_list)\nprint('제곱 리스트:', squared_list)",
+        "expected_output": "빈 리스트: []\n초기값을 가진 리스트: [1, 2, 3, 4, 5]\n문자열을 가진 리스트: ['apple', 'banana', 'cherry']\n제곱 리스트: [0, 1, 4, 9, 16]",
+        "quiz": [
+          {
+            "question": "빈 리스트를 생성하는 방법은 무엇인가요?",
+            "options": [
+              "[]",
+              "{}",
+              "()",
+              "''"
+            ],
+            "answer_index": 0,
+            "explanation": "빈 리스트는 대괄호 '[]'로 생성합니다."
+          },
+          {
+            "question": "리스트 컴프리헨션을 사용하여 0부터 4까지의 제곱을 가진 리스트를 생성하는 코드는 무엇인가요?",
+            "options": [
+              "[x^2 for x in range(5)]",
+              "[x**2 for x in range(5)]",
+              "[x**2 in range(5)]",
+              "[square(x) for x in range(5)]"
+            ],
+            "answer_index": 1,
+            "explanation": "리스트 컴프리헨션에서 제곱을 나타내기 위해 '**' 연산자를 사용합니다."
+          }
+        ],
+        "tips": "리스트를 생성할 때, 요소의 타입이나 개수를 고려하여 적절한 방법을 선택하세요."
+      },
+      {
+        "concept_id": 3,
+        "title": "리스트에 요소 추가하기",
+        "explanation": "리스트에 요소를 추가하는 방법에는 여러 가지가 있습니다. 가장 일반적인 방법은 `append()`, `extend()`, `insert()` 메서드를 사용하는 것입니다.\n\n1. **append()**: 리스트의 끝에 요소를 추가합니다.\n   ```python\n   my_list = [1, 2, 3]\n   my_list.append(4)  # 리스트의 끝에 4 추가\n   ```\n\n2. **extend()**: 리스트에 여러 개의 요소를 추가할 때 사용합니다. 다른 리스트를 인자로 받아서 그 요소들을 추가합니다.\n   ```python\n   my_list.extend([5, 6])  # 리스트에 여러 요소 추가\n   ```\n\n3. **insert()**: 특정 인덱스에 요소를 추가할 때 사용합니다. 첫 번째 인자는 인덱스, 두 번째 인자는 추가할 요소입니다.\n   ```python\n   my_list.insert(0, 0)  # 인덱스 0에 0 추가\n   ```\n\n이 세 가지 방법을 사용하여 리스트에 요소를 추가할 수 있습니다.",
+        "example_code": "# 리스트에 요소 추가하기\n\n# 1. append() 메서드 사용\nmy_list = [1, 2, 3]\nmy_list.append(4)  # 리스트의 끝에 4 추가\n\n# 2. extend() 메서드 사용\nmy_list.extend([5, 6])  # 리스트에 여러 요소 추가\n\n# 3. insert() 메서드 사용\nmy_list.insert(0, 0)  # 인덱스 0에 0 추가\n\n# 최종 리스트 출력\nprint(my_list)",
+        "expected_output": "[0, 1, 2, 3, 4, 5, 6]",
+        "quiz": [
+          {
+            "question": "append() 메서드는 무엇을 하는가?",
+            "options": [
+              "리스트의 시작에 요소 추가",
+              "리스트의 끝에 요소 추가",
+              "리스트의 중간에 요소 추가",
+              "리스트를 비우기"
+            ],
+            "answer_index": 1,
+            "explanation": "append() 메서드는 리스트의 끝에 요소를 추가하는 기능을 합니다."
+          },
+          {
+            "question": "extend() 메서드는 무엇을 하는가?",
+            "options": [
+              "리스트에 하나의 요소 추가",
+              "리스트에 여러 요소 추가",
+              "리스트의 특정 위치에 요소 추가",
+              "리스트의 요소 삭제"
+            ],
+            "answer_index": 1,
+            "explanation": "extend() 메서드는 다른 리스트의 요소들을 현재 리스트에 추가하는 기능을 합니다."
+          }
+        ],
+        "tips": "리스트에 요소를 추가할 때, append()는 하나의 요소, extend()는 여러 요소를 추가할 때 사용하세요. insert()는 특정 위치에 요소를 추가할 수 있습니다."
+      },
+      {
+        "concept_id": 4,
+        "title": "리스트에서 요소 삭제하기",
+        "explanation": "리스트에서 요소를 삭제하는 방법에는 여러 가지가 있습니다. 주로 사용되는 방법은 `remove()`, `pop()`, 그리고 `del` 키워드입니다.\n\n1. **remove()**: 특정 값을 가진 첫 번째 요소를 삭제합니다. 만약 해당 값이 리스트에 없다면 오류가 발생합니다.\n2. **pop()**: 리스트의 마지막 요소를 삭제하고 그 값을 반환합니다. 인덱스를 지정하면 해당 인덱스의 요소를 삭제할 수도 있습니다.\n3. **del**: 특정 인덱스의 요소를 삭제합니다. 인덱스를 지정하지 않으면 리스트 전체를 삭제할 수 있습니다.",
+        "example_code": "# 리스트 생성\nfruits = ['사과', '바나나', '체리', '오렌지']\n\n# remove() 메서드 사용\nfruits.remove('바나나')  # '바나나' 삭제\nprint('remove() 후:', fruits)\n\n# pop() 메서드 사용\npopped_fruit = fruits.pop()  # 마지막 요소 삭제\nprint('pop() 후:', fruits)\nprint('pop()으로 삭제된 과일:', popped_fruit)\n\n# del 키워드 사용\ndel fruits[0]  # 첫 번째 요소 삭제\nprint('del 후:', fruits)",
+        "expected_output": "remove() 후: ['사과', '체리', '오렌지']\npop() 후: ['사과', '체리']\npop()으로 삭제된 과일: 오렌지\ndel 후: ['체리']",
+        "quiz": [
+          {
+            "question": "remove() 메서드는 무엇을 삭제하나요?",
+            "options": [
+              "리스트의 마지막 요소",
+              "리스트의 첫 번째 요소",
+              "특정 값을 가진 첫 번째 요소",
+              "리스트 전체"
+            ],
+            "answer_index": 2,
+            "explanation": "remove() 메서드는 리스트에서 특정 값을 가진 첫 번째 요소를 삭제합니다."
+          },
+          {
+            "question": "pop() 메서드를 사용하면 어떤 결과를 얻을 수 있나요?",
+            "options": [
+              "리스트의 모든 요소",
+              "리스트의 마지막 요소",
+              "리스트의 첫 번째 요소",
+              "리스트의 길이"
+            ],
+            "answer_index": 1,
+            "explanation": "pop() 메서드는 리스트의 마지막 요소를 삭제하고 그 값을 반환합니다."
+          }
+        ],
+        "tips": "리스트에서 요소를 삭제할 때는 삭제하려는 요소가 리스트에 존재하는지 확인하는 것이 좋습니다. 그렇지 않으면 오류가 발생할 수 있습니다."
+      },
+      {
+        "concept_id": 5,
+        "title": "리스트 인덱싱과 슬라이싱",
+        "explanation": "리스트 인덱싱은 리스트의 특정 요소에 접근하는 방법입니다. 인덱스는 0부터 시작하며, 음수 인덱스를 사용하면 리스트의 끝에서부터 요소에 접근할 수 있습니다. 예를 들어, my_list[0]은 첫 번째 요소를, my_list[-1]은 마지막 요소를 의미합니다.\n\n슬라이싱은 리스트의 일부를 잘라내는 방법으로, my_list[start:end] 형식으로 사용합니다. 여기서 start는 포함되고, end는 포함되지 않습니다. 예를 들어, my_list[1:4]는 1번 인덱스부터 3번 인덱스까지의 요소를 포함하는 새로운 리스트를 생성합니다.",
+        "example_code": "my_list = [10, 20, 30, 40, 50]\n\n# 인덱싱\nfirst_element = my_list[0]  # 첫 번째 요소\nlast_element = my_list[-1]  # 마지막 요소\n\n# 슬라이싱\nsub_list = my_list[1:4]  # 1번 인덱스부터 3번 인덱스까지\n\nprint('첫 번째 요소:', first_element)\nprint('마지막 요소:', last_element)\nprint('슬라이스한 리스트:', sub_list)",
+        "expected_output": "첫 번째 요소: 10\n마지막 요소: 50\n슬라이스한 리스트: [20, 30, 40]",
+        "quiz": [
+          {
+            "question": "my_list = [10, 20, 30, 40, 50]에서 my_list[2]의 값은?",
+            "options": [
+              "10",
+              "20",
+              "30",
+              "40"
+            ],
+            "answer_index": 2,
+            "explanation": "my_list[2]는 0부터 시작하므로, 2번 인덱스의 값은 30입니다."
+          },
+          {
+            "question": "my_list = [10, 20, 30, 40, 50]에서 my_list[1:3]의 결과는?",
+            "options": [
+              "[20, 30]",
+              "[30, 40]",
+              "[20, 30, 40]",
+              "[10, 20]"
+            ],
+            "answer_index": 0,
+            "explanation": "my_list[1:3]는 1번 인덱스부터 2번 인덱스까지의 요소를 포함하므로, 결과는 [20, 30]입니다."
+          }
+        ],
+        "tips": "인덱스는 0부터 시작한다는 점을 항상 기억하세요. 슬라이싱을 할 때는 시작 인덱스는 포함되고, 끝 인덱스는 포함되지 않는다는 점도 주의해야 합니다."
+      },
+      {
+        "concept_id": 6,
+        "title": "리스트 정렬과 역순",
+        "explanation": "리스트를 정렬하는 방법과 역순으로 만드는 방법에 대해 알아보겠습니다. \n\n1. **정렬하기**: 리스트의 요소를 오름차순으로 정렬할 수 있습니다. `sort()` 메서드를 사용하면 리스트가 직접 정렬됩니다.\n2. **역순 만들기**: 리스트의 요소를 역순으로 배치할 수 있습니다. `reverse()` 메서드를 사용하면 리스트의 순서가 반대로 바뀝니다.",
+        "example_code": "# 리스트 정렬과 역순 예제\nmy_list = [5, 2, 9, 1, 5, 6]\n\n# 리스트 정렬\nmy_list.sort()\nprint('정렬된 리스트:', my_list)\n\n# 리스트를 역순으로 만들기\nmy_list.reverse()\nprint('역순 리스트:', my_list)",
+        "expected_output": "정렬된 리스트: [1, 2, 5, 5, 6, 9]\n역순 리스트: [9, 6, 5, 5, 2, 1]",
+        "quiz": [
+          {
+            "question": "리스트를 오름차순으로 정렬하기 위해 사용하는 메서드는 무엇인가요?",
+            "options": [
+              "sort()",
+              "reverse()",
+              "append()",
+              "remove()"
+            ],
+            "answer_index": 0,
+            "explanation": "리스트를 오름차순으로 정렬하기 위해서는 `sort()` 메서드를 사용합니다."
+          },
+          {
+            "question": "리스트의 순서를 반대로 바꾸기 위해 사용하는 메서드는 무엇인가요?",
+            "options": [
+              "sort()",
+              "reverse()",
+              "insert()",
+              "extend()"
+            ],
+            "answer_index": 1,
+            "explanation": "`reverse()` 메서드는 리스트의 순서를 반대로 바꾸는 데 사용됩니다."
+          }
+        ],
+        "tips": "리스트를 정렬할 때는 원본 리스트가 변경되므로 주의하세요. 원본 리스트를 유지하고 싶다면 `sorted()` 함수를 사용할 수 있습니다."
+      },
+      {
+        "concept_id": 7,
+        "title": "리스트 내포(리스트 컴프리헨션)",
+        "explanation": "리스트 내포는 기존 리스트를 기반으로 새로운 리스트를 생성하는 간결한 방법입니다. 일반적으로 반복문과 조건문을 사용하여 리스트를 만들 때보다 코드가 더 짧고 읽기 쉬워집니다. 예를 들어, 0부터 9까지의 제곱수를 생성하거나 특정 조건을 만족하는 요소만 필터링할 때 유용합니다.",
+        "example_code": "# 리스트 내포를 사용하여 0부터 9까지의 제곱수를 생성합니다.\nsquares = [x**2 for x in range(10)]\n\n# 결과 출력\nprint(squares)\n\n# 리스트 내포를 사용하여 짝수만 필터링합니다.\neven_numbers = [x for x in range(20) if x % 2 == 0]\n\n# 결과 출력\nprint(even_numbers)",
+        "expected_output": "[0, 1, 4, 9, 16, 25, 36, 49, 64, 81]\n[0, 2, 4, 6, 8, 10, 12, 14, 16, 18]",
+        "quiz": [
+          {
+            "question": "리스트 내포를 사용하여 0부터 9까지의 제곱수를 생성하는 코드에서 사용된 구문은 무엇인가요?",
+            "options": [
+              "for x in range(10)",
+              "if x % 2 == 0",
+              "x**2",
+              "range(10)"
+            ],
+            "answer_index": 0,
+            "explanation": "리스트 내포에서 'for x in range(10)' 구문은 0부터 9까지의 숫자를 반복하기 위해 사용됩니다."
+          },
+          {
+            "question": "다음 중 리스트 내포를 사용하여 짝수를 필터링하는 코드에서 올바른 조건문은 무엇인가요?",
+            "options": [
+              "if x % 2 == 1",
+              "if x % 2 == 0",
+              "if x > 10",
+              "if x < 5"
+            ],
+            "answer_index": 1,
+            "explanation": "짝수를 필터링하기 위해서는 'if x % 2 == 0' 조건문이 필요합니다."
+          }
+        ],
+        "tips": "리스트 내포는 코드의 가독성을 높여주지만, 복잡한 로직을 포함할 경우 오히려 가독성을 떨어뜨릴 수 있으니 적절히 사용하세요."
+      }
+    ],
+    "total_concepts": 7
+  },
+  "team_metrics": {
+    "plan_duration": 8.23,
+    "total_concepts": 7,
+    "worker_metrics": [
+      {
+        "concept_id": 1,
+        "title": "리스트란 무엇인가?",
+        "is_retry": false,
+        "duration": 16.1,
+        "tool_calls": 2,
+        "messages_count": 6,
+        "start_time": 1798597636.934,
+        "end_time": 1798597653.036
+      },
+      {
+        "concept_id": 2,
+        "title": "리스트 생성하기",
+        "is_retry": false,
+        "duration": 16.57,
+        "tool_calls": 1,
+        "messages_count": 5,
+        "start_time": 1798597636.947,
+        "end_time": 1798597653.515
+      },
+      {
+        "concept_id": 3,
+        "title": "리스트에 요소 추가하기",
+        "is_retry": false,
+        "duration": 17.43,
+        "tool_calls": 2,
+        "messages_count": 6,
+        "start_time": 1798597636.956,
+        "end_time": 1798597654.383
+      },
+      {
+        "concept_id": 4,
+        "title": "리스트에서 요소 삭제하기",
+        "is_retry": false,
+        "duration": 15.27,
+        "tool_calls": 2,
+        "messages_count": 6,
+        "start_time": 1798597636.966,
+        "end_time": 1798597652.233
+      },
+      {
+        "concept_id": 5,
+        "title": "리스트 인덱싱과 슬라이싱",
+        "is_retry": false,
+        "duration": 16.57,
+        "tool_calls": 2,
+        "messages_count": 6,
+        "start_time": 1798597636.977,
+        "end_time": 1798597653.549
+      },
+      {
+        "concept_id": 6,
+        "title": "리스트 정렬과 역순",
+        "is_retry": false,
+        "duration": 12.51,
+        "tool_calls": 2,
+        "messages_count": 6,
+        "start_time": 1798597636.987,
+        "end_time": 1798597649.501
+      },
+      {
+        "concept_id": 7,
+        "title": "리스트 내포(리스트 컴프리헨션)",
+        "is_retry": false,
+        "duration": 14.54,
+        "tool_calls": 2,
+        "messages_count": 6,
+        "start_time": 1798597636.995,
+        "end_time": 1798597651.534
+      }
+    ],
+    "total_tool_calls": 13,
+    "review_flags": [
+      {
+        "concept_id": 1,
+        "title": "리스트란 무엇인가?",
+        "issues": [],
+        "needs_retry": false,
+        "retry_task": null,
+        "feedback": ""
+      },
+      {
+        "concept_id": 2,
+        "title": "리스트 생성하기",
+        "issues": [],
+        "needs_retry": false,
+        "retry_task": null,
+        "feedback": ""
+      },
+      {
+        "concept_id": 3,
+        "title": "리스트에 요소 추가하기",
+        "issues": [],
+        "needs_retry": false,
+        "retry_task": null,
+        "feedback": ""
+      },
+      {
+        "concept_id": 4,
+        "title": "리스트에서 요소 삭제하기",
+        "issues": [],
+        "needs_retry": false,
+        "retry_task": null,
+        "feedback": ""
+      },
+      {
+        "concept_id": 5,
+        "title": "리스트 인덱싱과 슬라이싱",
+        "issues": [],
+        "needs_retry": false,
+        "retry_task": null,
+        "feedback": ""
+      },
+      {
+        "concept_id": 6,
+        "title": "리스트 정렬과 역순",
+        "issues": [],
+        "needs_retry": false,
+        "retry_task": null,
+        "feedback": ""
+      },
+      {
+        "concept_id": 7,
+        "title": "리스트 내포(리스트 컴프리헨션)",
+        "issues": [],
+        "needs_retry": false,
+        "retry_task": null,
+        "feedback": ""
+      }
+    ],
+    "wall_clock_duration": 26.35
+  }
+}
